@@ -38,6 +38,8 @@ brew "go"
 brew "helix"
 # Easy plain text accounting with command-line, terminal and web UIs
 brew "hledger"
+# Utility for directing compilation
+brew "make"
 # Deep clean and optimize your Mac
 brew "mole"
 # Remote terminal application
@@ -66,6 +68,8 @@ brew "yazi"
 brew "yt-dlp"
 # Watcher for macOS 10.14+ light/dark mode changes
 brew "cormacrelf/tap/dark-notify", trusted: true
+# LLM inference server optimized for Apple Silicon
+brew "jundot/omlx/omlx", args: ["with-grammar"], trusted: true
 # NextDNS DNS/53 to DoH Proxy
 brew "nextdns/tap/nextdns", trusted: true
 # Quantum Mechanical Keyboard (QMK) Firmware
@@ -76,8 +80,6 @@ cask "betterdisplay"
 cask "cardinal-search"
 # Developer platform
 cask "dotnet-sdk"
-# Developer platform
-cask "dotnet-sdk@8"
 cask "font-fira-code"
 cask "font-fontawesome"
 cask "font-inter"
@@ -98,6 +100,12 @@ cask "keyboardcleantool"
 cask "linearmouse"
 # Open-source cross-platform alternative to AirDrop
 cask "localsend"
+# Spreadsheet software
+cask "microsoft-excel"
+# Presentation software
+cask "microsoft-powerpoint"
+# Word processor
+cask "microsoft-word"
 # Utility to extend trackpad functionality
 cask "middleclick"
 # Knowledge base that works on top of a local folder of plain text Markdown files
@@ -108,8 +116,8 @@ cask "onedrive"
 cask "pearcleaner"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
-# Remote management solution
-cask "royal-tsx"
+# Centralises all remote connections on a single platform
+cask "remote-desktop-manager"
 # Real time file synchronisation software
 cask "syncthing-app"
 # Mesh VPN based on WireGuard
@@ -124,3 +132,4 @@ cask "transmission"
 cask "zed"
 # Gecko based web browser
 cask "zen"
+cargo "rustlings"
