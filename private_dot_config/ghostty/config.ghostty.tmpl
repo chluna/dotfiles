@@ -1,16 +1,15 @@
 {{- $fontSize := "10.0" -}}
-{{- $fontStyle := "Medium" -}}
+{{- $fontStyle := "Regular" -}}
 {{- if eq .chezmoi.os "darwin" -}}
 {{-   $fontSize = "12.0" -}}
-{{-   $fontStyle = "Retina" -}}
+{{-   $fontStyle = "Medium" -}}
 {{- end -}}
 
 theme = light:Catppuccin Latte,dark:Catppuccin Mocha
 font-size = {{ $fontSize }}
-font-family = Fira Code
+font-family = Maple Mono Normal
 font-style = {{ $fontStyle }}
-font-style-bold = Bold
-adjust-cell-height = 10%
+adjust-cell-height = 5%
 adjust-cursor-thickness = 2
 window-padding-x = 5
 window-padding-y = 5

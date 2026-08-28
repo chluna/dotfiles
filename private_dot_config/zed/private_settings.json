@@ -43,8 +43,13 @@
     "show": "auto"
   },
   "ui_font_family": ".SystemUIFont",
-  "buffer_line_height": "comfortable",
-  "buffer_font_family": "Fira Code",
+  "buffer_line_height": {
+    "custom": 1.5
+  },
+  "buffer_font_family": "Maple Mono Normal",
+  "buffer_font_fallbacks": [
+    "Symbols Nerd Font"
+  ],
   "icon_theme": {
     "mode": "system",
     "light": "Catppuccin Latte",
