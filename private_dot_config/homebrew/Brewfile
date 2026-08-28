@@ -1,5 +1,4 @@
 tap "cormacrelf/tap"
-tap "jundot/omlx", "https://github.com/jundot/omlx"
 tap "nextdns/tap"
 tap "osx-cross/arm", trusted: true
 tap "osx-cross/avr", trusted: true
@@ -68,8 +67,6 @@ brew "yazi"
 brew "yt-dlp"
 # Watcher for macOS 10.14+ light/dark mode changes
 brew "cormacrelf/tap/dark-notify", trusted: true
-# LLM inference server optimized for Apple Silicon
-brew "jundot/omlx/omlx", args: ["with-grammar"], trusted: true
 # NextDNS DNS/53 to DoH Proxy
 brew "nextdns/tap/nextdns", trusted: true
 # Quantum Mechanical Keyboard (QMK) Firmware
@@ -83,6 +80,7 @@ cask "dotnet-sdk"
 cask "font-fira-code"
 cask "font-fontawesome"
 cask "font-inter"
+cask "font-maple-mono-normal"
 cask "font-symbols-only-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
