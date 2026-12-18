@@ -1,4 +1,5 @@
 tap "cormacrelf/tap"
+tap "incoai/tap"
 tap "nextdns/tap"
 tap "osx-cross/arm", trusted: true
 tap "osx-cross/avr", trusted: true
@@ -53,20 +54,30 @@ brew "ripgrep"
 brew "ruff"
 # Rust toolchain installer
 brew "rustup"
+# 7-Zip is a file archiver with a high compression ratio
+brew "sevenzip"
 # SMART hard drive monitoring
 brew "smartmontools"
 # Very fast implementation of tldr in Rust
 brew "tealdeer"
+# Modernized, complete, self-contained TeX/LaTeX engine
+brew "tectonic"
 # Markup-based typesetting system
 brew "typst"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
+# Resumes as code in YAML
+brew "yamlresume"
 # Blazing fast terminal file manager written in Rust, based on async I/O
 brew "yazi"
 # Feature-rich command-line audio/video downloader
 brew "yt-dlp"
+# Programming language designed for robustness, optimality, and clarity
+brew "zig"
 # Watcher for macOS 10.14+ light/dark mode changes
 brew "cormacrelf/tap/dark-notify", trusted: true
+# Local inference engine for Apple silicon, built around the model
+brew "incoai/tap/splash", trusted: true
 # NextDNS DNS/53 to DoH Proxy
 brew "nextdns/tap/nextdns", trusted: true
 # Quantum Mechanical Keyboard (QMK) Firmware
@@ -77,10 +88,13 @@ cask "betterdisplay"
 cask "cardinal-search"
 # Developer platform
 cask "dotnet-sdk"
-cask "font-fira-code"
+# Icon font for interface symbols and brand logos
 cask "font-fontawesome"
+# Sans serif designed for interface text on screens
 cask "font-inter"
+# Coding font with conventional letterforms featuring programming ligatures
 cask "font-maple-mono-normal"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -92,10 +106,6 @@ cask "jan"
 cask "keepassxc"
 # File archiver
 cask "keka"
-# Blocks all Keyboard and TouchBar input
-cask "keyboardcleantool"
-# Customise mouse behavior
-cask "linearmouse"
 # Open-source cross-platform alternative to AirDrop
 cask "localsend"
 # Spreadsheet software
@@ -104,30 +114,27 @@ cask "microsoft-excel"
 cask "microsoft-powerpoint"
 # Word processor
 cask "microsoft-word"
-# Utility to extend trackpad functionality
-cask "middleclick"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
 # Cloud storage client
 cask "onedrive"
 # Utility to uninstall apps and remove leftover files from old/uninstalled apps
 cask "pearcleaner"
-# Move and resize windows using keyboard shortcuts or snap areas
-cask "rectangle"
 # Centralises all remote connections on a single platform
 cask "remote-desktop-manager"
 # Real time file synchronisation software
 cask "syncthing-app"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
-# Menu bar manager
-cask "thaw"
 # Customizable email client
 cask "thunderbird"
 # Open-source BitTorrent client
 cask "transmission"
+# Menu bar toolkit with keep-awake, system monitor and volume mixer
+cask "vorssaint"
 # Multiplayer code editor
 cask "zed"
 # Gecko based web browser
 cask "zen"
+cargo "cargo-zigbuild"
 cargo "rustlings"
