@@ -30,6 +30,9 @@ if status is-interactive
     if command -q cargo
         fish_add_path --append $HOME/.cargo/bin
     end
+    if not contains "$HOME/.omlx/bin" $PATH
+        fish_add_path --append $HOME/.omlx/bin
+    end
     {{- end }}
 
     # completions
@@ -153,7 +156,7 @@ if status is-interactive
         abbr --command brew s search
         abbr --command brew c "autoremove; brew cleanup -s"
         abbr --command brew e "bundle dump -f --file ~/.config/homebrew/Brewfile"
-        abbr --command brew up update
+        abbr --command brew up "update; and brew outdated"
         abbr --command brew ug "update; and brew upgrade"
         abbr --command brew ugg "update; and brew upgrade --greedy"
     end
