@@ -7,15 +7,19 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "diff_view_style": "unified",
   "show_whitespaces": "boundary",
   "ui_font_weight": 400.0,
   "buffer_font_weight": 400.0,
   "format_on_save": "off",
   "git_panel": {
+    "tree_view": false,
     "dock": "left"
   },
   "agent": {
-    "sidebar_side": "left",
+    "threads_sidebar": {
+      "position": "left"
+    },
     "favorite_models": [],
     "model_parameters": []
   },
